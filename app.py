@@ -66,7 +66,7 @@ if run_button:
     st.header("2. Tabel Probabilitas (Per 30 Menit)")
     
     col1, col2, col3 = st.columns(3)
-    time_points_table = np.arange(0, 4.5, 0.5) 
+    time_points_table = np.arange(0, 10, 0.5) 
 
     # Loop untuk menampilkan tabel di 3 kolom berdampingan
     for start_node in range(3):
